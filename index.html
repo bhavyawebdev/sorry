@@ -1,0 +1,1645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhavya's Ultimate Apology to Kriti 💙</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&display=swap');
+        
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+            background: linear-gradient(45deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .holographic {
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4, #45b7d1, #96ceb4, #feca57, #ff9ff3, #54a0ff);
+            background-size: 400% 400%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: hologram 4s ease-in-out infinite;
+            text-shadow: 0 0 30px rgba(255,255,255,0.5);
+        }
+        
+        @keyframes hologram {
+            0%, 100% { background-position: 0% 50%; filter: hue-rotate(0deg); }
+            25% { background-position: 100% 50%; filter: hue-rotate(90deg); }
+            50% { background-position: 100% 100%; filter: hue-rotate(180deg); }
+            75% { background-position: 0% 100%; filter: hue-rotate(270deg); }
+        }
+        
+        .floating-3d {
+            animation: float3d 4s ease-in-out infinite;
+            transform-style: preserve-3d;
+        }
+        
+        @keyframes float3d {
+            0%, 100% { 
+                transform: translateY(0px) rotateX(0deg) rotateY(0deg); 
+            }
+            25% { 
+                transform: translateY(-20px) rotateX(5deg) rotateY(5deg); 
+            }
+            50% { 
+                transform: translateY(-10px) rotateX(-5deg) rotateY(10deg); 
+            }
+            75% { 
+                transform: translateY(-15px) rotateX(5deg) rotateY(-5deg); 
+            }
+        }
+        
+        .particle-field {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+        
+        .particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: radial-gradient(circle, #fff, #ffd700);
+            border-radius: 50%;
+            animation: particleFloat 6s linear infinite;
+        }
+        
+        @keyframes particleFloat {
+            0% { 
+                opacity: 0; 
+                transform: translateY(100vh) scale(0) rotate(0deg); 
+            }
+            10% { 
+                opacity: 1; 
+                transform: translateY(90vh) scale(1) rotate(36deg); 
+            }
+            90% { 
+                opacity: 1; 
+                transform: translateY(10vh) scale(1.5) rotate(324deg); 
+            }
+            100% { 
+                opacity: 0; 
+                transform: translateY(0vh) scale(0) rotate(360deg); 
+            }
+        }
+        
+        .interactive-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+            transform-style: preserve-3d;
+            position: relative;
+        }
+        
+        .interactive-card:hover {
+            transform: translateY(-15px) rotateX(10deg) scale(1.05);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.3), 0 0 50px rgba(255,255,255,0.2);
+        }
+        
+        .interactive-card:active {
+            transform: translateY(-5px) rotateX(5deg) scale(1.02);
+        }
+        
+        .pulse-glow {
+            animation: pulseGlow 2s ease-in-out infinite;
+        }
+        
+        @keyframes pulseGlow {
+            0%, 100% { 
+                box-shadow: 0 0 20px rgba(255,255,255,0.3);
+                transform: scale(1);
+            }
+            50% { 
+                box-shadow: 0 0 40px rgba(255,255,255,0.6), 0 0 60px rgba(255,255,255,0.3);
+                transform: scale(1.02);
+            }
+        }
+        
+        .typing-advanced {
+            overflow: hidden;
+            border-right: 3px solid #fff;
+            white-space: nowrap;
+            animation: typewriter 5s steps(60, end), blinkCursor 1s step-end infinite;
+        }
+        
+        @keyframes typewriter {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+        
+        @keyframes blinkCursor {
+            from, to { border-color: transparent; }
+            50% { border-color: white; }
+        }
+        
+        .morphing-bg {
+            background: linear-gradient(45deg, #667eea, #764ba2, #f093fb, #f5576c, #4facfe, #00f2fe);
+            background-size: 400% 400%;
+            animation: morphBg 8s ease-in-out infinite;
+        }
+        
+        @keyframes morphBg {
+            0%, 100% { background-position: 0% 50%; }
+            25% { background-position: 100% 50%; }
+            50% { background-position: 100% 100%; }
+            75% { background-position: 0% 100%; }
+        }
+        
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        
+        .bounce-in-advanced {
+            animation: bounceInAdvanced 1.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+        
+        @keyframes bounceInAdvanced {
+            0% { 
+                transform: scale(0) rotate(-180deg); 
+                opacity: 0; 
+            }
+            60% { 
+                transform: scale(1.2) rotate(10deg); 
+                opacity: 1; 
+            }
+            100% { 
+                transform: scale(1) rotate(0deg); 
+                opacity: 1; 
+            }
+        }
+        
+        .emotion-wave {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .emotion-wave::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            animation: emotionSweep 3s infinite;
+        }
+        
+        @keyframes emotionSweep {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+        
+        .love-meter-advanced {
+            position: relative;
+            background: conic-gradient(from 0deg, #ff6b6b 0%, #feca57 25%, #48dbfb 50%, #ff9ff3 75%, #54a0ff 100%);
+            border-radius: 50%;
+            animation: loveMeterSpin 6s linear infinite;
+        }
+        
+        @keyframes loveMeterSpin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        .constellation-advanced {
+            position: relative;
+            width: 100%;
+            height: 250px;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 30px 30px;
+            overflow: hidden;
+        }
+        
+        .star-advanced {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: radial-gradient(circle, #fff, #ffd700);
+            border-radius: 50%;
+            animation: starTwinkle 3s ease-in-out infinite;
+            box-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+        }
+        
+        @keyframes starTwinkle {
+            0%, 100% { 
+                opacity: 0.3; 
+                transform: scale(1); 
+                box-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+            }
+            50% { 
+                opacity: 1; 
+                transform: scale(2); 
+                box-shadow: 0 0 20px rgba(255, 215, 0, 1);
+            }
+        }
+        
+        .voice-visualizer {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 3px;
+        }
+        
+        .voice-bar {
+            width: 4px;
+            background: linear-gradient(to top, #ff6b6b, #4ecdc4);
+            border-radius: 2px;
+            animation: voiceWave 1.2s ease-in-out infinite;
+        }
+        
+        .voice-bar:nth-child(1) { height: 15px; animation-delay: 0s; }
+        .voice-bar:nth-child(2) { height: 25px; animation-delay: 0.1s; }
+        .voice-bar:nth-child(3) { height: 20px; animation-delay: 0.2s; }
+        .voice-bar:nth-child(4) { height: 30px; animation-delay: 0.3s; }
+        .voice-bar:nth-child(5) { height: 22px; animation-delay: 0.4s; }
+        .voice-bar:nth-child(6) { height: 28px; animation-delay: 0.5s; }
+        .voice-bar:nth-child(7) { height: 18px; animation-delay: 0.6s; }
+        
+        @keyframes voiceWave {
+            0%, 100% { transform: scaleY(0.5); opacity: 0.7; }
+            50% { transform: scaleY(1.5); opacity: 1; }
+        }
+        
+        .progress-ring-advanced {
+            transform: rotate(-90deg);
+            filter: drop-shadow(0 0 10px rgba(255,255,255,0.5));
+        }
+        
+        .progress-ring-circle-advanced {
+            transition: stroke-dashoffset 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            filter: drop-shadow(0 0 5px currentColor);
+        }
+        
+        .memory-card-3d {
+            perspective: 1000px;
+            transform-style: preserve-3d;
+        }
+        
+        .memory-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            text-align: center;
+            transition: transform 0.8s;
+            transform-style: preserve-3d;
+        }
+        
+        .memory-card-3d.flipped .memory-card-inner {
+            transform: rotateY(180deg);
+        }
+        
+        .memory-card-front, .memory-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 1rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .memory-card-back {
+            transform: rotateY(180deg);
+        }
+        
+        .celebration-firework {
+            position: fixed;
+            pointer-events: none;
+            z-index: 1000;
+        }
+        
+        .firework-particle {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            animation: fireworkExplode 2s ease-out forwards;
+        }
+        
+        @keyframes fireworkExplode {
+            0% {
+                opacity: 1;
+                transform: scale(0);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            100% {
+                opacity: 0;
+                transform: scale(0);
+            }
+        }
+        
+        /* Mobile Optimizations */
+        @media (max-width: 768px) {
+            .holographic {
+                font-size: 2.5rem;
+                line-height: 1.2;
+            }
+            
+            .interactive-card:hover {
+                transform: translateY(-5px) scale(1.02);
+            }
+            
+            .floating-3d {
+                animation-duration: 6s;
+            }
+            
+            .constellation-advanced {
+                height: 200px;
+            }
+            
+            /* Mobile button fixes */
+            .interactive-card {
+                min-height: 120px !important;
+                padding: 1rem !important;
+                font-size: 0.9rem !important;
+            }
+            
+            .interactive-card .text-4xl {
+                font-size: 2.5rem !important;
+            }
+            
+            .interactive-card .text-lg {
+                font-size: 1rem !important;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .holographic {
+                font-size: 2rem;
+            }
+            
+            .interactive-card {
+                margin-bottom: 1rem;
+                min-height: 100px !important;
+                padding: 0.75rem !important;
+                font-size: 0.8rem !important;
+            }
+            
+            .interactive-card .text-4xl {
+                font-size: 2rem !important;
+                margin-bottom: 0.5rem !important;
+            }
+            
+            .interactive-card .text-lg {
+                font-size: 0.9rem !important;
+                line-height: 1.3 !important;
+            }
+            
+            .interactive-card .text-sm {
+                font-size: 0.75rem !important;
+            }
+            
+            /* Voice recording buttons mobile */
+            .grid.grid-cols-2.lg\\:grid-cols-4 {
+                grid-template-columns: 1fr 1fr !important;
+                gap: 0.75rem !important;
+            }
+            
+            .grid.grid-cols-2.lg\\:grid-cols-4 button {
+                min-height: 80px !important;
+                padding: 0.75rem !important;
+                font-size: 0.75rem !important;
+            }
+            
+            .grid.grid-cols-2.lg\\:grid-cols-4 button .text-2xl {
+                font-size: 1.5rem !important;
+            }
+        }
+        
+        /* Touch feedback */
+        .touch-feedback {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .touch-feedback::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.3s, height 0.3s;
+        }
+        
+        .touch-feedback:active::after {
+            width: 200px;
+            height: 200px;
+        }
+    </style>
+</head>
+<body class="morphing-bg">
+    <!-- Advanced Particle Field -->
+    <div id="particleField" class="particle-field"></div>
+    
+    <!-- Dynamic Weather System -->
+    <div id="weatherSystem" class="fixed inset-0 pointer-events-none z-0"></div>
+
+    <div class="container mx-auto px-3 sm:px-4 py-4 sm:py-6 min-h-screen flex flex-col items-center justify-center relative z-10">
+        
+        <!-- Revolutionary Header -->
+        <div class="floating-3d mb-6 sm:mb-8 text-center">
+            <h1 class="text-4xl sm:text-6xl md:text-8xl lg:text-9xl font-black mb-2 sm:mb-4">
+                <span class="holographic">Bhavya's Epic Apology</span>
+            </h1>
+            <div class="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-2">
+                to the Amazing 
+                <span class="holographic text-3xl sm:text-4xl md:text-5xl">Kriti</span>
+                <span class="pulse-glow inline-block text-3xl sm:text-4xl">💙</span>
+            </div>
+            <div class="text-sm sm:text-lg text-white/80 font-light">
+                Advanced Apology System v3.0 | Mobile Optimized
+            </div>
+        </div>
+
+        <!-- AI Emotion Detection System -->
+        <div class="glass-effect rounded-2xl sm:rounded-3xl p-4 sm:p-6 mb-6 sm:mb-8 shadow-2xl w-full max-w-5xl pulse-glow">
+            <h3 class="text-xl sm:text-2xl md:text-3xl font-bold text-white mb-4 text-center">🤖 Advanced AI Emotion Detector</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 items-center">
+                <div class="text-center">
+                    <div class="love-meter-advanced w-16 h-16 sm:w-20 sm:h-20 mx-auto mb-3 flex items-center justify-center">
+                        <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/20 rounded-full flex items-center justify-center">
+                            <span id="emotionEmoji" class="text-xl sm:text-2xl">😊</span>
+                        </div>
+                    </div>
+                    <div class="text-white text-sm sm:text-base">Current Mood</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-2xl sm:text-4xl font-bold text-green-400 mb-2" id="forgivenessChance">92%</div>
+                    <div class="text-white text-sm sm:text-base">Forgiveness Probability</div>
+                    <div class="bg-white/20 rounded-full h-2 sm:h-3 mt-2 overflow-hidden">
+                        <div id="probabilityBar" class="bg-gradient-to-r from-red-400 via-yellow-400 to-green-400 h-full rounded-full transition-all duration-1000" style="width: 92%;"></div>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <div class="text-lg sm:text-xl font-bold text-white mb-2" id="interactionCount">0 interactions</div>
+                    <div class="text-white/70 text-xs sm:text-sm">Building connection...</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Interactive Constellation -->
+        <div class="glass-effect rounded-2xl sm:rounded-3xl p-4 sm:p-6 mb-6 sm:mb-8 shadow-2xl w-full max-w-5xl">
+            <h3 class="text-xl sm:text-2xl md:text-3xl font-bold text-white mb-4 text-center">✨ Kriti's Name in the Stars</h3>
+            <div id="constellationAdvanced" class="constellation-advanced bg-black/30 rounded-xl sm:rounded-2xl mb-4"></div>
+            <div class="text-center">
+                <button onclick="lightUpConstellation()" class="interactive-card touch-feedback bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white font-bold py-2 sm:py-3 px-4 sm:px-6 rounded-full text-sm sm:text-base transition-all duration-300">
+                    🌟 Illuminate the Stars
+                </button>
+            </div>
+        </div>
+
+        <!-- REVOLUTIONARY Voice Recording & Message System -->
+        <div class="glass-effect rounded-2xl sm:rounded-3xl p-4 sm:p-6 mb-6 sm:mb-8 shadow-2xl w-full max-w-5xl emotion-wave">
+            <div class="flex flex-col items-center mb-4 gap-4">
+                <h3 class="text-xl sm:text-2xl md:text-3xl font-bold text-white text-center">💬 Bhavya's Voice Messages</h3>
+                
+                <!-- Voice Recording Controls -->
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 w-full max-w-4xl">
+                    <button onclick="startRecording()" id="recordBtn" class="interactive-card touch-feedback bg-red-500 hover:bg-red-600 text-white px-4 py-4 rounded-xl flex flex-col items-center space-y-2 transition-all duration-300 text-sm font-semibold min-h-[100px] justify-center">
+                        <span id="recordIcon" class="text-2xl">🎙️</span>
+                        <span id="recordText">Record Voice</span>
+                    </button>
+                    
+                    <button onclick="stopRecording()" id="stopBtn" class="interactive-card touch-feedback bg-gray-500 hover:bg-gray-600 text-white px-4 py-4 rounded-xl flex flex-col items-center space-y-2 transition-all duration-300 text-sm font-semibold min-h-[100px] justify-center opacity-50" disabled>
+                        <span class="text-2xl">⏹️</span>
+                        <span>Stop Recording</span>
+                    </button>
+                    
+                    <button onclick="playRecording()" id="playBtn" class="interactive-card touch-feedback bg-green-500 hover:bg-green-600 text-white px-4 py-4 rounded-xl flex flex-col items-center space-y-2 transition-all duration-300 text-sm font-semibold min-h-[100px] justify-center opacity-50" disabled>
+                        <span class="text-2xl">▶️</span>
+                        <span>Play Recording</span>
+                    </button>
+                    
+                    <button onclick="playAdvancedVoice()" class="interactive-card touch-feedback bg-blue-500 hover:bg-blue-600 text-white px-4 py-4 rounded-xl flex flex-col items-center space-y-2 transition-all duration-300 text-sm font-semibold min-h-[100px] justify-center">
+                        <span class="text-2xl">🎤</span>
+                        <span>AI Voice</span>
+                    </button>
+                </div>
+                
+                <!-- Recording Status & Visualizer -->
+                <div id="recordingStatus" class="hidden text-center">
+                    <div class="text-red-400 font-bold mb-2 text-sm sm:text-base">🔴 RECORDING...</div>
+                    <div id="recordingTimer" class="text-white text-xs sm:text-sm">00:00</div>
+                    <div id="voiceVisualizerRecording" class="voice-visualizer mt-2">
+                        <div class="voice-bar"></div>
+                        <div class="voice-bar"></div>
+                        <div class="voice-bar"></div>
+                        <div class="voice-bar"></div>
+                        <div class="voice-bar"></div>
+                        <div class="voice-bar"></div>
+                        <div class="voice-bar"></div>
+                    </div>
+                </div>
+                
+                <div id="voiceVisualizerAdvanced" class="voice-visualizer hidden">
+                    <div class="voice-bar"></div>
+                    <div class="voice-bar"></div>
+                    <div class="voice-bar"></div>
+                    <div class="voice-bar"></div>
+                    <div class="voice-bar"></div>
+                    <div class="voice-bar"></div>
+                    <div class="voice-bar"></div>
+                </div>
+            </div>
+            
+            <div id="advancedTypingMessage" class="text-base sm:text-lg md:text-xl text-white/90 leading-relaxed mb-4 sm:mb-6 typing-advanced">
+                Kriti, you are the most incredible person I know...
+            </div>
+            <div class="text-center">
+                <div class="text-4xl sm:text-5xl mb-3 sm:mb-4">🥺</div>
+                <div class="text-lg sm:text-xl md:text-2xl text-white font-semibold">Can you find it in your heart to forgive me?</div>
+            </div>
+        </div>
+
+        <!-- Ultimate Interactive Response Buttons - PERFECTLY FIXED -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4 mb-8 w-full max-w-6xl">
+            <button onclick="showUltimateResponse('forgiven')" class="interactive-card touch-feedback bg-gradient-to-br from-green-400 via-green-500 to-green-600 text-white font-bold py-8 px-6 rounded-2xl text-lg shadow-xl border border-green-300/50 pulse-glow min-h-[160px] flex flex-col justify-center items-center transition-all duration-300 hover:scale-105 active:scale-95">
+                <div class="text-4xl mb-3">💚</div>
+                <div class="font-black text-center leading-tight text-lg">YES! I Forgive You!</div>
+                <div class="text-sm opacity-90 mt-2 text-center">Complete Forgiveness</div>
+            </button>
+            
+            <button onclick="showUltimateResponse('conditional')" class="interactive-card touch-feedback bg-gradient-to-br from-yellow-400 via-orange-500 to-red-500 text-white font-bold py-8 px-6 rounded-2xl text-lg shadow-xl border border-yellow-300/50 min-h-[160px] flex flex-col justify-center items-center transition-all duration-300 hover:scale-105 active:scale-95">
+                <div class="text-4xl mb-3">🤔</div>
+                <div class="font-black text-center leading-tight text-lg">Show Me You've Changed</div>
+                <div class="text-sm opacity-90 mt-2 text-center">Prove Your Growth</div>
+            </button>
+            
+            <button onclick="showUltimateResponse('time')" class="interactive-card touch-feedback bg-gradient-to-br from-blue-400 via-purple-500 to-indigo-600 text-white font-bold py-8 px-6 rounded-2xl text-lg shadow-xl border border-blue-300/50 min-h-[160px] flex flex-col justify-center items-center transition-all duration-300 hover:scale-105 active:scale-95">
+                <div class="text-4xl mb-3">⏳</div>
+                <div class="font-black text-center leading-tight text-lg">I Need More Time</div>
+                <div class="text-sm opacity-90 mt-2 text-center">Healing Process</div>
+            </button>
+            
+            <button onclick="showUltimateResponse('hurt')" class="interactive-card touch-feedback bg-gradient-to-br from-pink-400 via-red-500 to-purple-600 text-white font-bold py-8 px-6 rounded-2xl text-lg shadow-xl border border-pink-300/50 min-h-[160px] flex flex-col justify-center items-center transition-all duration-300 hover:scale-105 active:scale-95">
+                <div class="text-4xl mb-3">💔</div>
+                <div class="font-black text-center leading-tight text-lg">I'm Still Deeply Hurt</div>
+                <div class="text-sm opacity-90 mt-2 text-center">Need Understanding</div>
+            </button>
+            
+            <button onclick="showUltimateResponse('talk')" class="interactive-card touch-feedback bg-gradient-to-br from-teal-400 via-cyan-500 to-blue-500 text-white font-bold py-8 px-6 rounded-2xl text-lg shadow-xl border border-teal-300/50 min-h-[160px] flex flex-col justify-center items-center transition-all duration-300 hover:scale-105 active:scale-95">
+                <div class="text-4xl mb-3">💬</div>
+                <div class="font-black text-center leading-tight text-lg">Let's Have a Real Talk</div>
+                <div class="text-sm opacity-90 mt-2 text-center">Open Communication</div>
+            </button>
+            
+            <button onclick="showUltimateResponse('future')" class="interactive-card touch-feedback bg-gradient-to-br from-indigo-400 via-purple-500 to-pink-600 text-white font-bold py-8 px-6 rounded-2xl text-lg shadow-xl border border-indigo-300/50 min-h-[160px] flex flex-col justify-center items-center transition-all duration-300 hover:scale-105 active:scale-95">
+                <div class="text-4xl mb-3">🌟</div>
+                <div class="font-black text-center leading-tight text-lg">Build Our Future</div>
+                <div class="text-sm opacity-90 mt-2 text-center">Moving Forward Together</div>
+            </button>
+        </div>
+
+        <!-- Advanced Response Display -->
+        <div id="ultimateResponseDisplay" class="hidden glass-effect rounded-2xl sm:rounded-3xl p-6 sm:p-8 mb-6 sm:mb-8 shadow-2xl w-full max-w-5xl">
+            <div id="responseContentAdvanced" class="text-center"></div>
+        </div>
+
+        <!-- Interactive Memory Palace -->
+        <div class="glass-effect rounded-2xl sm:rounded-3xl p-4 sm:p-6 mb-6 sm:mb-8 shadow-2xl w-full max-w-5xl">
+            <h3 class="text-xl sm:text-2xl md:text-3xl font-bold text-white mb-4 sm:mb-6 text-center">🏰 Our Memory Palace</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+                <div class="memory-card-3d touch-feedback" onclick="flipMemoryCard(this, 'friendship')">
+                    <div class="memory-card-inner">
+                        <div class="memory-card-front glass-effect p-6 min-h-[180px] flex flex-col justify-center items-center text-center cursor-pointer hover:bg-white/20 transition-all duration-300">
+                            <div class="text-4xl sm:text-5xl mb-3 animate-bounce">🤝</div>
+                            <div class="text-white font-bold text-lg mb-2">Our Friendship</div>
+                            <div class="text-white/80 text-sm">Click to explore our bond</div>
+                            <div class="text-xs text-white/60 mt-2">✨ Tap to reveal ✨</div>
+                        </div>
+                        <div class="memory-card-back glass-effect p-6 min-h-[180px] flex flex-col justify-center items-center text-center bg-gradient-to-br from-pink-500/30 to-purple-500/30">
+                            <div class="text-3xl mb-3">🤝💕🌟✨💎</div>
+                            <div class="text-white font-semibold text-base mb-2">Unbreakable Bond</div>
+                            <div class="text-white/90 text-sm leading-relaxed">The precious friendship we built through trust, endless conversations, shared dreams, and countless beautiful memories that I treasure forever!</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-card-3d touch-feedback" onclick="flipMemoryCard(this, 'laughter')">
+                    <div class="memory-card-inner">
+                        <div class="memory-card-front glass-effect p-6 min-h-[180px] flex flex-col justify-center items-center text-center cursor-pointer hover:bg-white/20 transition-all duration-300">
+                            <div class="text-4xl sm:text-5xl mb-3 animate-pulse">😂</div>
+                            <div class="text-white font-bold text-lg mb-2">Endless Laughter</div>
+                            <div class="text-white/80 text-sm">Click to remember joy</div>
+                            <div class="text-xs text-white/60 mt-2">✨ Tap to reveal ✨</div>
+                        </div>
+                        <div class="memory-card-back glass-effect p-6 min-h-[180px] flex flex-col justify-center items-center text-center bg-gradient-to-br from-yellow-500/30 to-orange-500/30">
+                            <div class="text-3xl mb-3">😂🎉😄🤣✨</div>
+                            <div class="text-white font-semibold text-base mb-2">Pure Joy</div>
+                            <div class="text-white/90 text-sm leading-relaxed">All those magical moments when we laughed until our stomachs hurt, shared inside jokes, and created the most wonderful memories filled with pure happiness!</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-card-3d touch-feedback" onclick="flipMemoryCard(this, 'support')">
+                    <div class="memory-card-inner">
+                        <div class="memory-card-front glass-effect p-6 min-h-[180px] flex flex-col justify-center items-center text-center cursor-pointer hover:bg-white/20 transition-all duration-300">
+                            <div class="text-4xl sm:text-5xl mb-3 animate-bounce">🤗</div>
+                            <div class="text-white font-bold text-lg mb-2">Mutual Support</div>
+                            <div class="text-white/80 text-sm">Click to feel the love</div>
+                            <div class="text-xs text-white/60 mt-2">✨ Tap to reveal ✨</div>
+                        </div>
+                        <div class="memory-card-back glass-effect p-6 min-h-[180px] flex flex-col justify-center items-center text-center bg-gradient-to-br from-green-500/30 to-blue-500/30">
+                            <div class="text-3xl mb-3">🤗💪❤️🌟💎</div>
+                            <div class="text-white font-semibold text-base mb-2">Always There</div>
+                            <div class="text-white/90 text-sm leading-relaxed">Being each other's rock through every challenge, celebrating victories together, and knowing we could always count on one another no matter what!</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-card-3d touch-feedback" onclick="flipMemoryCard(this, 'adventures')">
+                    <div class="memory-card-inner">
+                        <div class="memory-card-front glass-effect p-6 min-h-[180px] flex flex-col justify-center items-center text-center cursor-pointer hover:bg-white/20 transition-all duration-300">
+                            <div class="text-4xl sm:text-5xl mb-3 animate-spin" style="animation-duration: 3s;">🌟</div>
+                            <div class="text-white font-bold text-lg mb-2">Our Adventures</div>
+                            <div class="text-white/80 text-sm">Click to relive moments</div>
+                            <div class="text-xs text-white/60 mt-2">✨ Tap to reveal ✨</div>
+                        </div>
+                        <div class="memory-card-back glass-effect p-6 min-h-[180px] flex flex-col justify-center items-center text-center bg-gradient-to-br from-purple-500/30 to-pink-500/30">
+                            <div class="text-3xl mb-3">🌟🎭🎨🎪🎯</div>
+                            <div class="text-white font-semibold text-base mb-2">Epic Journeys</div>
+                            <div class="text-white/90 text-sm leading-relaxed">Every adventure we shared, from spontaneous plans to deep conversations under the stars, creating a tapestry of unforgettable experiences!</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-card-3d touch-feedback" onclick="flipMemoryCard(this, 'dreams')">
+                    <div class="memory-card-inner">
+                        <div class="memory-card-front glass-effect p-6 min-h-[180px] flex flex-col justify-center items-center text-center cursor-pointer hover:bg-white/20 transition-all duration-300">
+                            <div class="text-4xl sm:text-5xl mb-3 animate-pulse">💭</div>
+                            <div class="text-white font-bold text-lg mb-2">Shared Dreams</div>
+                            <div class="text-white/80 text-sm">Click to dream together</div>
+                            <div class="text-xs text-white/60 mt-2">✨ Tap to reveal ✨</div>
+                        </div>
+                        <div class="memory-card-back glass-effect p-6 min-h-[180px] flex flex-col justify-center items-center text-center bg-gradient-to-br from-indigo-500/30 to-cyan-500/30">
+                            <div class="text-3xl mb-3">💭🌈🚀⭐🌙</div>
+                            <div class="text-white font-semibold text-base mb-2">Future Together</div>
+                            <div class="text-white/90 text-sm leading-relaxed">All the dreams we shared about our future, the plans we made, and the beautiful vision of growing together through life's journey!</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-card-3d touch-feedback" onclick="flipMemoryCard(this, 'heart')">
+                    <div class="memory-card-inner">
+                        <div class="memory-card-front glass-effect p-6 min-h-[180px] flex flex-col justify-center items-center text-center cursor-pointer hover:bg-white/20 transition-all duration-300">
+                            <div class="text-4xl sm:text-5xl mb-3 animate-bounce">💖</div>
+                            <div class="text-white font-bold text-lg mb-2">Heart Connection</div>
+                            <div class="text-white/80 text-sm">Click to feel the love</div>
+                            <div class="text-xs text-white/60 mt-2">✨ Tap to reveal ✨</div>
+                        </div>
+                        <div class="memory-card-back glass-effect p-6 min-h-[180px] flex flex-col justify-center items-center text-center bg-gradient-to-br from-red-500/30 to-pink-500/30">
+                            <div class="text-3xl mb-3">💖💕💝🌹✨</div>
+                            <div class="text-white font-semibold text-base mb-2">Soul Deep</div>
+                            <div class="text-white/90 text-sm leading-relaxed">The deep connection of our hearts, understanding each other without words, and the pure love that made our friendship so incredibly special!</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Advanced Forgiveness Progress Ring -->
+        <div class="glass-effect rounded-2xl sm:rounded-3xl p-6 sm:p-8 mb-6 sm:mb-8 shadow-2xl w-full max-w-5xl">
+            <h3 class="text-xl sm:text-2xl md:text-3xl font-bold text-white mb-4 sm:mb-6 text-center">💖 Forgiveness Journey Tracker</h3>
+            <div class="flex flex-col lg:flex-row items-center justify-center gap-6 sm:gap-8">
+                <div class="relative">
+                    <svg class="progress-ring-advanced w-32 h-32 sm:w-40 sm:h-40" viewBox="0 0 160 160">
+                        <circle cx="80" cy="80" r="70" stroke="rgba(255,255,255,0.2)" stroke-width="10" fill="none"/>
+                        <circle id="progressRingAdvanced" cx="80" cy="80" r="70" stroke="url(#advancedGradient)" stroke-width="10" fill="none" 
+                                stroke-dasharray="440" stroke-dashoffset="264" class="progress-ring-circle-advanced"/>
+                        <defs>
+                            <linearGradient id="advancedGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" style="stop-color:#ff6b6b"/>
+                                <stop offset="25%" style="stop-color:#feca57"/>
+                                <stop offset="50%" style="stop-color:#48dbfb"/>
+                                <stop offset="75%" style="stop-color:#ff9ff3"/>
+                                <stop offset="100%" style="stop-color:#54a0ff"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <div class="absolute inset-0 flex flex-col items-center justify-center">
+                        <div id="forgivenessPercentAdvanced" class="text-2xl sm:text-3xl font-bold text-white">40%</div>
+                        <div class="text-white/70 text-xs sm:text-sm">Forgiven</div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-3 sm:gap-4 w-full max-w-md">
+                    <button onclick="boostForgiveness(15)" class="interactive-card touch-feedback bg-pink-500 hover:bg-pink-600 text-white py-2 sm:py-3 px-3 sm:px-4 rounded-lg sm:rounded-xl transition-all duration-300 text-sm sm:text-base">
+                        💕 Send Love
+                    </button>
+                    <button onclick="boostForgiveness(20)" class="interactive-card touch-feedback bg-purple-500 hover:bg-purple-600 text-white py-2 sm:py-3 px-3 sm:px-4 rounded-lg sm:rounded-xl transition-all duration-300 text-sm sm:text-base">
+                        🤗 Show Care
+                    </button>
+                    <button onclick="boostForgiveness(25)" class="interactive-card touch-feedback bg-blue-500 hover:bg-blue-600 text-white py-2 sm:py-3 px-3 sm:px-4 rounded-lg sm:rounded-xl transition-all duration-300 text-sm sm:text-base">
+                        🌟 Promise Growth
+                    </button>
+                    <button onclick="boostForgiveness(30)" class="interactive-card touch-feedback bg-green-500 hover:bg-green-600 text-white py-2 sm:py-3 px-3 sm:px-4 rounded-lg sm:rounded-xl transition-all duration-300 text-sm sm:text-base">
+                        💚 Heal Together
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- REVOLUTIONARY Real-Time Chat System -->
+        <div class="glass-effect rounded-2xl sm:rounded-3xl p-4 sm:p-6 mb-6 sm:mb-8 shadow-2xl w-full max-w-5xl">
+            <div class="flex items-center justify-between mb-4 sm:mb-6">
+                <h3 class="text-xl sm:text-2xl md:text-3xl font-bold text-white">💬 Live Chat with Bhavya & Kriti</h3>
+                <div class="flex items-center space-x-2">
+                    <div id="connectionStatus" class="flex items-center space-x-1">
+                        <div class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></div>
+                        <span class="text-green-400 text-xs sm:text-sm font-semibold">LIVE</span>
+                    </div>
+                    <button onclick="toggleChat()" id="chatToggle" class="interactive-card touch-feedback bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-full text-xs sm:text-sm">
+                        Open Chat
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Chat Interface -->
+            <div id="chatInterface" class="hidden">
+                <div id="chatMessages" class="glass-effect rounded-xl p-3 sm:p-4 mb-3 sm:mb-4 h-64 sm:h-80 overflow-y-auto space-y-2 sm:space-y-3">
+                    <div class="flex items-start space-x-2 sm:space-x-3">
+                        <div class="w-6 h-6 sm:w-8 sm:h-8 bg-blue-500 rounded-full flex items-center justify-center text-xs sm:text-sm">B</div>
+                        <div class="bg-blue-500/20 rounded-lg p-2 sm:p-3 max-w-xs sm:max-w-sm">
+                            <div class="text-white text-xs sm:text-sm">Kriti, I'm so sorry for everything. Can we please talk? 💙</div>
+                            <div class="text-white/50 text-xs mt-1">Just now</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Chat Input -->
+                <div class="flex space-x-2 sm:space-x-3">
+                    <input type="text" id="chatInput" placeholder="Type your message..." class="flex-1 bg-white/10 border border-white/20 rounded-full px-3 sm:px-4 py-2 sm:py-3 text-white placeholder-white/50 focus:outline-none focus:border-white/40 text-xs sm:text-sm">
+                    <button onclick="sendMessage()" class="interactive-card touch-feedback bg-blue-500 hover:bg-blue-600 text-white px-4 sm:px-6 py-2 sm:py-3 rounded-full text-xs sm:text-sm">
+                        Send 💙
+                    </button>
+                </div>
+                
+                <!-- Quick Response Buttons -->
+                <div class="flex flex-wrap gap-1 sm:gap-2 mt-3 sm:mt-4">
+                    <button onclick="quickReply('I miss you too 💕')" class="bg-pink-500/30 hover:bg-pink-500/50 text-white px-2 sm:px-3 py-1 sm:py-2 rounded-full text-xs transition-all">💕 Miss you</button>
+                    <button onclick="quickReply('Let\\'s talk it out 🤗')" class="bg-green-500/30 hover:bg-green-500/50 text-white px-2 sm:px-3 py-1 sm:py-2 rounded-full text-xs transition-all">🤗 Let's talk</button>
+                    <button onclick="quickReply('I need time to think 🤔')" class="bg-yellow-500/30 hover:bg-yellow-500/50 text-white px-2 sm:px-3 py-1 sm:py-2 rounded-full text-xs transition-all">🤔 Need time</button>
+                    <button onclick="quickReply('I forgive you ❤️')" class="bg-red-500/30 hover:bg-red-500/50 text-white px-2 sm:px-3 py-1 sm:py-2 rounded-full text-xs transition-all">❤️ Forgive</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Digital Promise Contract -->
+        <div class="glass-effect rounded-2xl sm:rounded-3xl p-6 sm:p-8 shadow-2xl w-full max-w-5xl">
+            <h3 class="text-xl sm:text-2xl md:text-3xl font-bold text-white mb-4 sm:mb-6 text-center">📜 Bhavya's Sacred Promise to Kriti</h3>
+            <div class="glass-effect rounded-xl sm:rounded-2xl p-4 sm:p-6 mb-4 sm:mb-6">
+                <div class="text-white leading-relaxed text-sm sm:text-base">
+                    <p class="mb-3 sm:mb-4 font-semibold text-base sm:text-lg">I, Bhavya, solemnly promise to Kriti:</p>
+                    <ul class="list-disc list-inside space-y-2 text-xs sm:text-sm">
+                        <li>Always treat you with the utmost respect, kindness, and consideration</li>
+                        <li>Listen to your feelings with my whole heart and validate your emotions</li>
+                        <li>Never take our precious friendship for granted ever again</li>
+                        <li>Be more thoughtful, empathetic, and mindful in all my words and actions</li>
+                        <li>Work tirelessly every single day to rebuild the trust I've broken</li>
+                        <li>Create new, beautiful memories that will last a lifetime</li>
+                        <li>Be the loyal, caring friend you deserve and so much more</li>
+                        <li>Learn from my mistakes and grow into a better person for you</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center">
+                <button onclick="signUltimatePromise()" class="interactive-card touch-feedback bg-gradient-to-r from-purple-500 via-pink-500 to-red-500 hover:from-purple-600 hover:via-pink-600 hover:to-red-600 text-white font-bold py-3 sm:py-4 px-6 sm:px-8 rounded-full text-base sm:text-lg transition-all duration-300 shadow-xl pulse-glow">
+                    💖 Sign with My Heart & Soul
+                </button>
+                <div id="ultimateSignature" class="hidden mt-4 sm:mt-6 p-4 sm:p-6 glass-effect rounded-xl sm:rounded-2xl border border-green-400">
+                    <div class="text-3xl sm:text-4xl mb-2 sm:mb-3">✍️💖</div>
+                    <div class="text-white font-semibold text-sm sm:text-base">Promise signed with infinite love and unwavering commitment!</div>
+                    <div class="text-white/70 text-xs sm:text-sm mt-2">Digital Signature: <span id="ultimateTimestamp"></span></div>
+                    <div class="text-white/70 text-xs sm:text-sm">Witnessed by the stars above ⭐</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let forgivenessLevel = 40;
+        let interactionCounter = 0;
+        let probabilityScore = 92;
+        let isConstellationLit = false;
+        let mediaRecorder;
+        let audioChunks = [];
+        let recordedAudio;
+        let recordingTimer;
+        let recordingSeconds = 0;
+        let isChatOpen = false;
+        
+        // Initialize advanced particle system
+        function initAdvancedParticles() {
+            const particleField = document.getElementById('particleField');
+            
+            setInterval(() => {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + 'vw';
+                particle.style.animationDelay = Math.random() * 2 + 's';
+                particle.style.animationDuration = (Math.random() * 4 + 4) + 's';
+                
+                // Random colors for particles
+                const colors = ['#ff6b6b', '#4ecdc4', '#45b7d1', '#feca57', '#ff9ff3', '#54a0ff'];
+                const color = colors[Math.floor(Math.random() * colors.length)];
+                particle.style.background = `radial-gradient(circle, ${color}, ${color}aa)`;
+                
+                particleField.appendChild(particle);
+                
+                setTimeout(() => {
+                    if (particle.parentNode) {
+                        particle.remove();
+                    }
+                }, 8000);
+            }, 200);
+        }
+        
+        // Advanced typing animation
+        setTimeout(() => {
+            const message = document.getElementById('advancedTypingMessage');
+            const fullMessage = "Kriti, you are the most incredible person I know, and I can't imagine my life without your friendship. I messed up so badly, and I see the pain I've caused you. Every moment without your smile feels like an eternity. I'm not just sorry for what I did - I'm sorry for not being the friend you deserved from the beginning. You mean absolutely everything to me, and I'll spend every waking moment proving that I can be worthy of your trust again. Please, give me one more chance to make this right and show you how much you truly mean to me. 💙";
+            
+            message.innerHTML = '';
+            message.classList.remove('typing-advanced');
+            
+            let i = 0;
+            function typeAdvanced() {
+                if (i < fullMessage.length) {
+                    message.innerHTML += fullMessage.charAt(i);
+                    i++;
+                    setTimeout(typeAdvanced, 40);
+                }
+            }
+            typeAdvanced();
+        }, 3000);
+        
+        // Create advanced constellation
+        function createAdvancedConstellation() {
+            const constellation = document.getElementById('constellationAdvanced');
+            const name = 'KRITI';
+            
+            // More detailed star positions for KRITI
+            const starPositions = [
+                // K - more detailed
+                {x: 20, y: 30}, {x: 20, y: 50}, {x: 20, y: 70}, {x: 20, y: 90}, {x: 20, y: 110},
+                {x: 35, y: 70}, {x: 50, y: 50}, {x: 50, y: 90}, {x: 65, y: 30}, {x: 65, y: 110},
+                
+                // R - enhanced
+                {x: 90, y: 30}, {x: 90, y: 50}, {x: 90, y: 70}, {x: 90, y: 90}, {x: 90, y: 110},
+                {x: 105, y: 30}, {x: 120, y: 30}, {x: 120, y: 50}, {x: 105, y: 70}, {x: 120, y: 90}, {x: 135, y: 110},
+                
+                // I - detailed
+                {x: 160, y: 30}, {x: 175, y: 30}, {x: 190, y: 30}, {x: 175, y: 50}, {x: 175, y: 70}, 
+                {x: 175, y: 90}, {x: 160, y: 110}, {x: 175, y: 110}, {x: 190, y: 110},
+                
+                // T - enhanced
+                {x: 220, y: 30}, {x: 235, y: 30}, {x: 250, y: 30}, {x: 235, y: 50}, {x: 235, y: 70}, 
+                {x: 235, y: 90}, {x: 235, y: 110},
+                
+                // I - detailed
+                {x: 280, y: 30}, {x: 295, y: 30}, {x: 310, y: 30}, {x: 295, y: 50}, {x: 295, y: 70}, 
+                {x: 295, y: 90}, {x: 280, y: 110}, {x: 295, y: 110}, {x: 310, y: 110}
+            ];
+            
+            starPositions.forEach((pos, index) => {
+                const star = document.createElement('div');
+                star.className = 'star-advanced';
+                star.style.left = pos.x + 'px';
+                star.style.top = pos.y + 'px';
+                star.style.animationDelay = (index * 0.05) + 's';
+                constellation.appendChild(star);
+            });
+        }
+        
+        function lightUpConstellation() {
+            const stars = document.querySelectorAll('.star-advanced');
+            stars.forEach((star, index) => {
+                setTimeout(() => {
+                    star.style.background = 'radial-gradient(circle, #ffd700, #ffed4e)';
+                    star.style.boxShadow = '0 0 20px #ffd700, 0 0 40px #ffd700';
+                    star.style.transform = 'scale(2.5)';
+                    star.style.zIndex = '100';
+                }, index * 50);
+            });
+            
+            isConstellationLit = true;
+            boostForgiveness(20);
+            updateInteractionCount();
+        }
+        
+        // Advanced voice message
+        function playAdvancedVoice() {
+            const visualizer = document.getElementById('voiceVisualizerAdvanced');
+            visualizer.classList.remove('hidden');
+            
+            const message = "Hey Kriti, it's Bhavya. I know I messed up really badly, and I can't stop thinking about how much I hurt you. You're the most amazing friend anyone could ask for, and I was an idiot to take that for granted. I'm so, so sorry. Please forgive me. I promise I'll be better.";
+            
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(message);
+                utterance.rate = 0.7;
+                utterance.pitch = 1.1;
+                utterance.volume = 0.9;
+                
+                utterance.onend = () => {
+                    visualizer.classList.add('hidden');
+                };
+                
+                speechSynthesis.speak(utterance);
+            }
+            
+            setTimeout(() => {
+                visualizer.classList.add('hidden');
+            }, 12000);
+            
+            boostForgiveness(25);
+            updateInteractionCount();
+        }
+        
+        // Ultimate response system
+        function showUltimateResponse(responseType) {
+            const display = document.getElementById('ultimateResponseDisplay');
+            const content = document.getElementById('responseContentAdvanced');
+            
+            let responseHTML = '';
+            
+            switch(responseType) {
+                case 'forgiven':
+                    responseHTML = `
+                        <div class="bounce-in-advanced">
+                            <div class="text-5xl sm:text-6xl mb-4 sm:mb-6">🎉✨💚✨🎉</div>
+                            <div class="text-3xl sm:text-4xl md:text-5xl font-black mb-4 sm:mb-6 holographic">KRITI FORGIVES BHAVYA!</div>
+                            <div class="text-lg sm:text-xl md:text-2xl mb-4 sm:mb-6">You've just made me the happiest person in the universe! Your forgiveness is the greatest gift!</div>
+                            <div class="text-base sm:text-lg text-white/90">I promise to treasure our friendship like the precious gem it is and never, ever let you down again. Let's create the most beautiful memories together! 🌈💕</div>
+                        </div>
+                    `;
+                    forgivenessLevel = 100;
+                    probabilityScore = 100;
+                    createMegaCelebration();
+                    break;
+                    
+                case 'conditional':
+                    responseHTML = `
+                        <div class="bounce-in-advanced">
+                            <div class="text-4xl sm:text-5xl mb-4 sm:mb-6">🤔💭🌟</div>
+                            <div class="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 sm:mb-6">I hear you loud and clear, Kriti!</div>
+                            <div class="text-lg sm:text-xl mb-4 sm:mb-6">You want to see real change, and I completely respect that.</div>
+                            <div class="text-base sm:text-lg text-white/90">I'll prove through my actions, not just words, how much you mean to me. Your trust is worth fighting for with everything I have! 💪💙</div>
+                        </div>
+                    `;
+                    boostForgiveness(30);
+                    probabilityScore = Math.min(100, probabilityScore + 15);
+                    break;
+                    
+                case 'time':
+                    responseHTML = `
+                        <div class="bounce-in-advanced">
+                            <div class="text-4xl sm:text-5xl mb-4 sm:mb-6">⏳💙⏳</div>
+                            <div class="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 sm:mb-6">Time heals all wounds, Kriti</div>
+                            <div class="text-lg sm:text-xl mb-4 sm:mb-6">I completely understand that healing takes time, and I respect that.</div>
+                            <div class="text-base sm:text-lg text-white/90">I'll be patient and keep showing you my love and commitment every single day. You're worth waiting for forever! 🌅💕</div>
+                        </div>
+                    `;
+                    boostForgiveness(20);
+                    probabilityScore = Math.min(100, probabilityScore + 10);
+                    break;
+                    
+                case 'hurt':
+                    responseHTML = `
+                        <div class="bounce-in-advanced">
+                            <div class="text-4xl sm:text-5xl mb-4 sm:mb-6">💔🤗💔</div>
+                            <div class="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 sm:mb-6">I feel your pain deeply, Kriti</div>
+                            <div class="text-lg sm:text-xl mb-4 sm:mb-6">Your hurt is completely valid, and I take full responsibility for causing it.</div>
+                            <div class="text-base sm:text-lg text-white/90">I see the pain in your heart, and it absolutely breaks mine. I'll do everything humanly possible to heal what I've broken. You deserve the world. 💙🙏</div>
+                        </div>
+                    `;
+                    boostForgiveness(15);
+                    probabilityScore = Math.max(30, probabilityScore - 5);
+                    break;
+                    
+                case 'talk':
+                    responseHTML = `
+                        <div class="bounce-in-advanced">
+                            <div class="text-4xl sm:text-5xl mb-4 sm:mb-6">💬🤝💬</div>
+                            <div class="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 sm:mb-6">Yes! Let's talk it all through!</div>
+                            <div class="text-lg sm:text-xl mb-4 sm:mb-6">Communication is the bridge to healing, and I'm ready to cross it with you.</div>
+                            <div class="text-base sm:text-lg text-white/90">I'm here to listen with my whole heart, understand completely, and work together to rebuild what we had. Your voice is the most important thing to me! 🌟💙</div>
+                        </div>
+                    `;
+                    boostForgiveness(35);
+                    probabilityScore = Math.min(100, probabilityScore + 20);
+                    break;
+                    
+                case 'future':
+                    responseHTML = `
+                        <div class="bounce-in-advanced">
+                            <div class="text-4xl sm:text-5xl mb-4 sm:mb-6">🌟🚀🌟</div>
+                            <div class="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 sm:mb-6">Building our amazing future together!</div>
+                            <div class="text-lg sm:text-xl mb-4 sm:mb-6">Let's create something even more beautiful than what we had before.</div>
+                            <div class="text-base sm:text-lg text-white/90">Our friendship will emerge stronger, more beautiful, and more precious than ever! I'm committed to making our future brighter than the stars! 🌈✨</div>
+                        </div>
+                    `;
+                    boostForgiveness(40);
+                    probabilityScore = Math.min(100, probabilityScore + 25);
+                    break;
+            }
+            
+            content.innerHTML = responseHTML;
+            display.classList.remove('hidden');
+            display.classList.add('bounce-in-advanced');
+            
+            updateInteractionCount();
+            updateEmotionDisplay();
+        }
+        
+        // Memory card interactions
+        function flipMemoryCard(card, memoryType) {
+            card.classList.toggle('flipped');
+            
+            setTimeout(() => {
+                createMemoryHearts(card);
+            }, 400);
+            
+            boostForgiveness(15);
+            updateInteractionCount();
+        }
+        
+        function createMemoryHearts(card) {
+            for (let i = 0; i < 5; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.innerHTML = '💕';
+                    heart.style.position = 'absolute';
+                    heart.style.left = '50%';
+                    heart.style.top = '50%';
+                    heart.style.transform = 'translate(-50%, -50%)';
+                    heart.style.fontSize = '1.5rem';
+                    heart.style.pointerEvents = 'none';
+                    heart.style.zIndex = '1000';
+                    heart.style.animation = 'heartFloat 2s ease-out forwards';
+                    
+                    card.appendChild(heart);
+                    
+                    setTimeout(() => {
+                        if (heart.parentNode) {
+                            heart.remove();
+                        }
+                    }, 2000);
+                }, i * 200);
+            }
+        }
+        
+        // Advanced forgiveness system
+        function boostForgiveness(amount) {
+            if (forgivenessLevel < 100) {
+                forgivenessLevel = Math.min(100, forgivenessLevel + amount);
+                updateForgivenessDisplay();
+                
+                if (forgivenessLevel >= 100) {
+                    createMegaCelebration();
+                }
+            }
+            updateInteractionCount();
+            updateEmotionDisplay();
+        }
+        
+        function updateForgivenessDisplay() {
+            const ring = document.getElementById('progressRingAdvanced');
+            const percent = document.getElementById('forgivenessPercentAdvanced');
+            const circumference = 440;
+            const offset = circumference - (forgivenessLevel / 100) * circumference;
+            
+            ring.style.strokeDashoffset = offset;
+            percent.textContent = forgivenessLevel + '%';
+            
+            if (forgivenessLevel >= 100) {
+                ring.style.stroke = 'url(#completeGradient)';
+                ring.style.filter = 'drop-shadow(0 0 20px #00ff00)';
+            }
+        }
+        
+        function updateInteractionCount() {
+            interactionCounter++;
+            document.getElementById('interactionCount').textContent = interactionCounter + ' interactions';
+            
+            // Update probability based on interactions
+            probabilityScore = Math.min(100, 60 + (interactionCounter * 3) + (forgivenessLevel * 0.4));
+            document.getElementById('forgivenessChance').textContent = Math.round(probabilityScore) + '%';
+            document.getElementById('probabilityBar').style.width = probabilityScore + '%';
+        }
+        
+        function updateEmotionDisplay() {
+            const emoji = document.getElementById('emotionEmoji');
+            
+            if (forgivenessLevel >= 90) emoji.textContent = '😍';
+            else if (forgivenessLevel >= 70) emoji.textContent = '😊';
+            else if (forgivenessLevel >= 50) emoji.textContent = '🙂';
+            else if (forgivenessLevel >= 30) emoji.textContent = '😐';
+            else emoji.textContent = '😔';
+        }
+        
+        // Ultimate promise signing
+        function signUltimatePromise() {
+            const signature = document.getElementById('ultimateSignature');
+            const timestamp = document.getElementById('ultimateTimestamp');
+            
+            timestamp.textContent = new Date().toLocaleString();
+            signature.classList.remove('hidden');
+            signature.classList.add('bounce-in-advanced');
+            
+            boostForgiveness(35);
+            createHeartStorm();
+        }
+        
+        // Mega celebration system
+        function createMegaCelebration() {
+            // Massive fireworks
+            for (let i = 0; i < 8; i++) {
+                setTimeout(() => {
+                    createFirework(Math.random() * window.innerWidth, Math.random() * window.innerHeight * 0.6);
+                }, i * 300);
+            }
+            
+            // Confetti explosion
+            for (let i = 0; i < 100; i++) {
+                setTimeout(() => {
+                    createConfetti();
+                }, i * 30);
+            }
+            
+            // Heart storm
+            createHeartStorm();
+        }
+        
+        function createFirework(x, y) {
+            const firework = document.createElement('div');
+            firework.className = 'celebration-firework';
+            firework.style.left = x + 'px';
+            firework.style.top = y + 'px';
+            
+            const colors = ['#ff6b6b', '#4ecdc4', '#45b7d1', '#feca57', '#ff9ff3', '#54a0ff'];
+            
+            for (let i = 0; i < 12; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'firework-particle';
+                particle.style.background = colors[Math.floor(Math.random() * colors.length)];
+                
+                const angle = (i * 30) * Math.PI / 180;
+                const distance = 50 + Math.random() * 50;
+                
+                particle.style.transform = `translate(${Math.cos(angle) * distance}px, ${Math.sin(angle) * distance}px)`;
+                
+                firework.appendChild(particle);
+            }
+            
+            document.body.appendChild(firework);
+            
+            setTimeout(() => {
+                if (firework.parentNode) {
+                    firework.remove();
+                }
+            }, 2000);
+        }
+        
+        function createConfetti() {
+            const confetti = document.createElement('div');
+            const emojis = ['🎉', '✨', '💚', '🌟', '💙', '💕', '🌈', '🎊', '💖', '🌸', '🦋', '⭐'];
+            
+            confetti.innerHTML = emojis[Math.floor(Math.random() * emojis.length)];
+            confetti.style.position = 'fixed';
+            confetti.style.left = Math.random() * 100 + 'vw';
+            confetti.style.top = '-50px';
+            confetti.style.fontSize = (Math.random() * 2 + 1) + 'rem';
+            confetti.style.zIndex = '1000';
+            confetti.style.pointerEvents = 'none';
+            confetti.style.animation = `confettiFall ${Math.random() * 3 + 4}s linear forwards`;
+            
+            document.body.appendChild(confetti);
+            
+            setTimeout(() => {
+                if (confetti.parentNode) {
+                    confetti.remove();
+                }
+            }, 7000);
+        }
+        
+        function createHeartStorm() {
+            for (let i = 0; i < 30; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.innerHTML = ['💕', '💖', '💗', '💙', '💜', '🧡'][Math.floor(Math.random() * 6)];
+                    heart.style.position = 'fixed';
+                    heart.style.left = Math.random() * 100 + 'vw';
+                    heart.style.top = '-50px';
+                    heart.style.fontSize = (Math.random() * 1.5 + 1) + 'rem';
+                    heart.style.zIndex = '1000';
+                    heart.style.pointerEvents = 'none';
+                    heart.style.animation = `heartStorm ${Math.random() * 2 + 3}s ease-out forwards`;
+                    
+                    document.body.appendChild(heart);
+                    
+                    setTimeout(() => {
+                        if (heart.parentNode) {
+                            heart.remove();
+                        }
+                    }, 5000);
+                }, i * 100);
+            }
+        }
+        
+        // REVOLUTIONARY Voice Recording System - FULLY FIXED
+        let currentStream = null;
+        
+        async function startRecording() {
+            try {
+                // Request microphone access with better constraints
+                currentStream = await navigator.mediaDevices.getUserMedia({ 
+                    audio: {
+                        echoCancellation: true,
+                        noiseSuppression: true,
+                        sampleRate: 44100
+                    } 
+                });
+                
+                // Check if MediaRecorder is supported
+                if (!MediaRecorder.isTypeSupported('audio/webm')) {
+                    throw new Error('MediaRecorder not supported');
+                }
+                
+                mediaRecorder = new MediaRecorder(currentStream, {
+                    mimeType: 'audio/webm'
+                });
+                
+                audioChunks = [];
+                recordingSeconds = 0;
+                
+                mediaRecorder.ondataavailable = event => {
+                    if (event.data.size > 0) {
+                        audioChunks.push(event.data);
+                    }
+                };
+                
+                mediaRecorder.onstop = () => {
+                    try {
+                        const audioBlob = new Blob(audioChunks, { type: 'audio/webm' });
+                        const audioUrl = URL.createObjectURL(audioBlob);
+                        recordedAudio = new Audio(audioUrl);
+                        
+                        // Enable play button
+                        const playBtn = document.getElementById('playBtn');
+                        playBtn.disabled = false;
+                        playBtn.classList.remove('opacity-50');
+                        playBtn.classList.add('bg-green-500', 'hover:bg-green-600');
+                        
+                        // Stop all tracks to release microphone
+                        if (currentStream) {
+                            currentStream.getTracks().forEach(track => track.stop());
+                            currentStream = null;
+                        }
+                        
+                        // Show success notification
+                        showNotification('🎉 Voice recorded successfully! Click Play to hear it back.', 'success');
+                        
+                    } catch (error) {
+                        console.error('Error processing recording:', error);
+                        showNotification('❌ Error processing recording. Please try again.', 'error');
+                    }
+                };
+                
+                mediaRecorder.onerror = (event) => {
+                    console.error('MediaRecorder error:', event.error);
+                    showNotification('❌ Recording error. Please try again.', 'error');
+                };
+                
+                // Start recording
+                mediaRecorder.start(100); // Collect data every 100ms
+                
+                // Update UI
+                const recordBtn = document.getElementById('recordBtn');
+                const stopBtn = document.getElementById('stopBtn');
+                const recordIcon = document.getElementById('recordIcon');
+                const recordText = document.getElementById('recordText');
+                const recordingStatus = document.getElementById('recordingStatus');
+                
+                recordBtn.disabled = true;
+                recordBtn.classList.add('opacity-50');
+                stopBtn.disabled = false;
+                stopBtn.classList.remove('opacity-50');
+                recordingStatus.classList.remove('hidden');
+                recordIcon.textContent = '🔴';
+                recordText.textContent = 'Recording...';
+                
+                // Start timer
+                recordingTimer = setInterval(() => {
+                    recordingSeconds++;
+                    const minutes = Math.floor(recordingSeconds / 60);
+                    const seconds = recordingSeconds % 60;
+                    const timerElement = document.getElementById('recordingTimer');
+                    if (timerElement) {
+                        timerElement.textContent = 
+                            `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+                    }
+                }, 1000);
+                
+                boostForgiveness(20);
+                updateInteractionCount();
+                
+                showNotification('🎙️ Recording started! Speak your heart out to Kriti!', 'info');
+                
+            } catch (error) {
+                console.error('Recording error:', error);
+                let errorMessage = '❌ Could not access microphone. ';
+                
+                if (error.name === 'NotAllowedError') {
+                    errorMessage += 'Please allow microphone access and try again! 🎤';
+                } else if (error.name === 'NotFoundError') {
+                    errorMessage += 'No microphone found. Please connect a microphone! 🎤';
+                } else {
+                    errorMessage += 'Please check your microphone settings and try again! 🎤';
+                }
+                
+                showNotification(errorMessage, 'error');
+            }
+        }
+        
+        function stopRecording() {
+            try {
+                if (mediaRecorder && mediaRecorder.state === 'recording') {
+                    mediaRecorder.stop();
+                    clearInterval(recordingTimer);
+                    
+                    // Update UI
+                    const recordBtn = document.getElementById('recordBtn');
+                    const stopBtn = document.getElementById('stopBtn');
+                    const recordIcon = document.getElementById('recordIcon');
+                    const recordText = document.getElementById('recordText');
+                    const recordingStatus = document.getElementById('recordingStatus');
+                    
+                    recordBtn.disabled = false;
+                    recordBtn.classList.remove('opacity-50');
+                    stopBtn.disabled = true;
+                    stopBtn.classList.add('opacity-50');
+                    recordingStatus.classList.add('hidden');
+                    recordIcon.textContent = '🎙️';
+                    recordText.textContent = 'Record Voice';
+                    
+                    showNotification('⏹️ Recording stopped! Processing your voice message...', 'info');
+                }
+            } catch (error) {
+                console.error('Stop recording error:', error);
+                showNotification('❌ Error stopping recording. Please refresh and try again.', 'error');
+            }
+        }
+        
+        function playRecording() {
+            try {
+                if (recordedAudio) {
+                    recordedAudio.currentTime = 0; // Reset to beginning
+                    
+                    recordedAudio.onplay = () => {
+                        showNotification('▶️ Playing your voice message to Kriti! 💙', 'info');
+                    };
+                    
+                    recordedAudio.onended = () => {
+                        showNotification('🎵 Voice message finished playing!', 'success');
+                    };
+                    
+                    recordedAudio.onerror = () => {
+                        showNotification('❌ Error playing recording. Please try recording again.', 'error');
+                    };
+                    
+                    recordedAudio.play();
+                    boostForgiveness(15);
+                    updateInteractionCount();
+                } else {
+                    showNotification('❌ No recording found. Please record a message first! 🎙️', 'error');
+                }
+            } catch (error) {
+                console.error('Play recording error:', error);
+                showNotification('❌ Error playing recording. Please try again.', 'error');
+            }
+        }
+        
+        // Notification system
+        function showNotification(message, type = 'info') {
+            const notification = document.createElement('div');
+            notification.className = `fixed top-4 right-4 z-50 p-4 rounded-lg shadow-lg max-w-sm transition-all duration-300 transform translate-x-full`;
+            
+            const colors = {
+                success: 'bg-green-500 text-white',
+                error: 'bg-red-500 text-white',
+                info: 'bg-blue-500 text-white',
+                warning: 'bg-yellow-500 text-black'
+            };
+            
+            notification.className += ` ${colors[type] || colors.info}`;
+            notification.innerHTML = `
+                <div class="flex items-center space-x-2">
+                    <div class="flex-1 text-sm font-medium">${message}</div>
+                    <button onclick="this.parentElement.parentElement.remove()" class="text-white hover:text-gray-200">✕</button>
+                </div>
+            `;
+            
+            document.body.appendChild(notification);
+            
+            // Animate in
+            setTimeout(() => {
+                notification.classList.remove('translate-x-full');
+            }, 100);
+            
+            // Auto remove after 5 seconds
+            setTimeout(() => {
+                if (notification.parentElement) {
+                    notification.classList.add('translate-x-full');
+                    setTimeout(() => {
+                        if (notification.parentElement) {
+                            notification.remove();
+                        }
+                    }, 300);
+                }
+            }, 5000);
+        }
+        
+        // REVOLUTIONARY Real-Time Chat System
+        function toggleChat() {
+            const chatInterface = document.getElementById('chatInterface');
+            const chatToggle = document.getElementById('chatToggle');
+            
+            isChatOpen = !isChatOpen;
+            
+            if (isChatOpen) {
+                chatInterface.classList.remove('hidden');
+                chatToggle.textContent = 'Close Chat';
+                chatToggle.classList.remove('bg-blue-500', 'hover:bg-blue-600');
+                chatToggle.classList.add('bg-red-500', 'hover:bg-red-600');
+                
+                // Simulate Kriti coming online
+                setTimeout(() => {
+                    addMessage('K', 'Kriti', 'Hi Bhavya... I saw your message 💙', 'pink');
+                }, 2000);
+                
+            } else {
+                chatInterface.classList.add('hidden');
+                chatToggle.textContent = 'Open Chat';
+                chatToggle.classList.remove('bg-red-500', 'hover:bg-red-600');
+                chatToggle.classList.add('bg-blue-500', 'hover:bg-blue-600');
+            }
+            
+            updateInteractionCount();
+        }
+        
+        function sendMessage() {
+            const input = document.getElementById('chatInput');
+            const message = input.value.trim();
+            
+            if (message) {
+                addMessage('B', 'Bhavya', message, 'blue');
+                input.value = '';
+                
+                // Simulate Kriti's responses
+                setTimeout(() => {
+                    const responses = [
+                        'I appreciate you reaching out... 💙',
+                        'This means a lot to me, Bhavya 🥺',
+                        'I can see you really care... ❤️',
+                        'Thank you for being so thoughtful 💕',
+                        'I needed to hear this from you 🤗',
+                        'Your words touch my heart 💖'
+                    ];
+                    const randomResponse = responses[Math.floor(Math.random() * responses.length)];
+                    addMessage('K', 'Kriti', randomResponse, 'pink');
+                }, Math.random() * 3000 + 1000);
+                
+                boostForgiveness(10);
+                updateInteractionCount();
+            }
+        }
+        
+        function quickReply(message) {
+            addMessage('K', 'Kriti', message, 'pink');
+            
+            // Bhavya's automatic responses
+            setTimeout(() => {
+                const responses = {
+                    'I miss you too 💕': 'You have no idea how much that means to me! 😭💙',
+                    'Let\'s talk it out 🤗': 'Yes! I want to understand everything and make it right! 🙏',
+                    'I need time to think 🤔': 'Of course, take all the time you need. I\'ll be here waiting 💙',
+                    'I forgive you ❤️': 'THANK YOU SO MUCH! You\'ve just made me the happiest person alive! 🎉💖'
+                };
+                
+                const response = responses[message] || 'Thank you for sharing your feelings with me 💙';
+                addMessage('B', 'Bhavya', response, 'blue');
+            }, 1500);
+            
+            if (message.includes('forgive')) {
+                boostForgiveness(50);
+                createMegaCelebration();
+            } else {
+                boostForgiveness(25);
+            }
+            
+            updateInteractionCount();
+        }
+        
+        function addMessage(initial, sender, message, color) {
+            const chatMessages = document.getElementById('chatMessages');
+            const messageDiv = document.createElement('div');
+            
+            const isKriti = sender === 'Kriti';
+            const alignment = isKriti ? 'justify-end' : 'justify-start';
+            const bgColor = isKriti ? 'bg-pink-500/20' : 'bg-blue-500/20';
+            
+            messageDiv.className = `flex items-start space-x-2 sm:space-x-3 ${alignment}`;
+            messageDiv.innerHTML = `
+                ${!isKriti ? `<div class="w-6 h-6 sm:w-8 sm:h-8 bg-${color}-500 rounded-full flex items-center justify-center text-xs sm:text-sm font-bold">${initial}</div>` : ''}
+                <div class="${bgColor} rounded-lg p-2 sm:p-3 max-w-xs sm:max-w-sm ${isKriti ? 'order-first' : ''}">
+                    <div class="text-white text-xs sm:text-sm">${message}</div>
+                    <div class="text-white/50 text-xs mt-1">Just now</div>
+                </div>
+                ${isKriti ? `<div class="w-6 h-6 sm:w-8 sm:h-8 bg-${color}-500 rounded-full flex items-center justify-center text-xs sm:text-sm font-bold">${initial}</div>` : ''}
+            `;
+            
+            chatMessages.appendChild(messageDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+            
+            // Add typing animation
+            messageDiv.style.opacity = '0';
+            messageDiv.style.transform = 'translateY(20px)';
+            setTimeout(() => {
+                messageDiv.style.transition = 'all 0.3s ease';
+                messageDiv.style.opacity = '1';
+                messageDiv.style.transform = 'translateY(0)';
+            }, 100);
+        }
+        
+        // Enhanced chat input handling
+        document.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter' && document.getElementById('chatInput') === document.activeElement) {
+                sendMessage();
+            }
+        });
+
+        // Initialize everything
+        document.addEventListener('DOMContentLoaded', function() {
+            initAdvancedParticles();
+            createAdvancedConstellation();
+            updateForgivenessDisplay();
+            updateEmotionDisplay();
+            
+            // Add dynamic animations
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes heartFloat {
+                    0% { transform: translate(-50%, -50%) scale(0); opacity: 1; }
+                    50% { transform: translate(-50%, -150%) scale(1.5); opacity: 1; }
+                    100% { transform: translate(-50%, -200%) scale(0); opacity: 0; }
+                }
+                
+                @keyframes confettiFall {
+                    to { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+                }
+                
+                @keyframes heartStorm {
+                    to { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+                }
+            `;
+            document.head.appendChild(style);
+        });
+        
+        // Touch feedback for mobile
+        document.addEventListener('touchstart', function(e) {
+            if (e.target.classList.contains('touch-feedback')) {
+                e.target.style.transform = 'scale(0.95)';
+            }
+        });
+        
+        document.addEventListener('touchend', function(e) {
+            if (e.target.classList.contains('touch-feedback')) {
+                setTimeout(() => {
+                    e.target.style.transform = '';
+                }, 150);
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'978e2b19969dd80f',t:'MTc1NjgyODI4Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
